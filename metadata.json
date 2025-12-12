@@ -1,0 +1,5 @@
+{
+  "name": "Zidi Story Book",
+  "description": "A modern, responsive storybook website and admin panel. Users can browse and read stories in a beautiful e-book interface. An admin panel allows for adding, editing, and deleting stories, with all data saved to local storage.",
+  "requestFramePermissions": []
+}

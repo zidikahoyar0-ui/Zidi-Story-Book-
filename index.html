@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale-1.0" />
+    <title>Zidi Story Book</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Lato', sans-serif;
+      }
+      .font-playfair {
+        font-family: 'Playfair Display', serif;
+      }
+      .font-cormorant {
+        font-family: 'Cormorant Garamond', serif;
+      }
+
+      .lined-paper {
+        background-color: #ffeaf2;
+        background-image: repeating-linear-gradient(to bottom, transparent 0px, transparent 33px, #f8d4e4 34px);
+        line-height: 34px;
+        color: #2c2c2c;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1) inset;
+      }
+
+      @keyframes slide-in-from-right {
+        0% { transform: translateX(100%); opacity: 0; }
+        100% { transform: translateX(0); opacity: 1; }
+      }
+
+      @keyframes slide-in-from-left {
+        0% { transform: translateX(-100%); opacity: 0; }
+        100% { transform: translateX(0); opacity: 1; }
+      }
+      
+      .animate-slide-in-right {
+        animation: slide-in-from-right 0.5s ease-out forwards;
+      }
+      
+      .animate-slide-in-left {
+        animation: slide-in-from-left 0.5s ease-out forwards;
+      }
+
+      @keyframes sparkle-float {
+        0%, 100% {
+          transform: translateY(0) scale(1);
+          opacity: 0.8;
+        }
+        50% {
+          transform: translateY(-20px) scale(1.1);
+          opacity: 1;
+        }
+      }
+
+      .sparkle {
+        position: absolute;
+        background-color: white;
+        border-radius: 50%;
+        animation: sparkle-float infinite;
+        filter: blur(1.5px);
+        box-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #e60073;
+      }
+
+      @keyframes bg-pan {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+
+      .animated-background {
+        background: linear-gradient(270deg, #8c52ff, #5ce1e6, #ff7b9b, #8c52ff);
+        background-size: 800% 800%;
+        animation: bg-pan 20s ease infinite;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.10.1"
+  }
+}
+</script>
+</head>
+  <body class="bg-slate-50 dark:bg-slate-900 text-slate-800 dark:text-slate-200">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
